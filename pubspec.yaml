@@ -1,0 +1,34 @@
+name: flow_keep
+description: >-
+  Never lose a user's progress. Local-first persistence and recovery for
+  multi-step Flutter workflows, with attachments, schema migration and history.
+version: 0.1.0
+homepage: https://iamrama.co.in/
+repository: https://github.com/iamrama/flowkeep
+issue_tracker: https://github.com/iamrama/flowkeep/issues
+topics:
+  - persistence
+  - workflow
+  - sqlite
+  - autosave
+
+environment:
+  sdk: ^3.5.0
+  flutter: ">=3.24.0"
+
+platforms:
+  android:
+  ios:
+
+dependencies:
+  flutter:
+    sdk: flutter
+  path_provider: ^2.1.0
+  sqflite: ^2.3.0
+  sqflite_common: ^2.5.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  sqflite_common_ffi: ^2.3.0

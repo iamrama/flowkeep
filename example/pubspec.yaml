@@ -1,0 +1,27 @@
+name: flowkeep_example
+description: FlowKeep example app - KYC and checkout journeys that survive interruption.
+publish_to: none
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flow_keep:
+    path: ../
+  cryptography: ^2.7.0
+  flutter_secure_storage: ">=9.2.0 <12.0.0"
+  image_picker: ^1.1.0
+  path_provider: ^2.1.0
+
+dev_dependencies:
+  integration_test:
+    sdk: flutter
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
