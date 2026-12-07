@@ -16,6 +16,12 @@ environment:
   sdk: ^3.5.0
   flutter: ">=3.24.0"
 
+screenshots:
+  - description: Example app home screen listing the sample workflows.
+    path: doc/screenshots/home.png
+  - description: Recovery prompt offering to continue a saved application.
+    path: doc/screenshots/recovery_prompt.png
+
 platforms:
   android:
   ios:

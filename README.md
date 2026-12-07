@@ -1,5 +1,8 @@
 # FlowKeep
 
+[![pub package](https://img.shields.io/pub/v/flow_keep.svg)](https://pub.dev/packages/flow_keep)
+[![License: Apache 2.0](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](https://github.com/iamrama/flowkeep/blob/main/LICENSE)
+
 **Never lose a user's progress.**
 
 FlowKeep (`flow_keep`) saves and restores whole multi-step journeys in Flutter
@@ -9,6 +12,23 @@ contains no native code of its own.
 
 Website: <https://iamrama.co.in/>
 
+## Screenshots
+
+From the example app on Android.
+
+| Home | Recovery prompt |
+|:---:|:---:|
+| <img src="https://raw.githubusercontent.com/iamrama/flowkeep/main/doc/screenshots/home.png" width="270" alt="Example app home screen listing KYC and checkout workflows"> | <img src="https://raw.githubusercontent.com/iamrama/flowkeep/main/doc/screenshots/recovery_prompt.png" width="270" alt="Recovery prompt offering to continue a saved KYC application"> |
+
+## Features
+
+- Resume a multi-step journey at the saved step, with its data and files.
+- Atomic, revisioned checkpoints in SQLite, plus debounced autosave.
+- Interruption detection, expiry and a recovery history.
+- Managed attachments and schema migrations.
+- Sensitive-key exclusion and optional encryption through your own cipher.
+- Works with any state management or navigation. No backend.
+
 It differs from a form-autosave helper by treating the *journey* as the unit:
 steps, attachments, schema migration, expiry and a recovery history.
 
@@ -17,12 +37,15 @@ autosave delay are lost if the process is killed.
 
 ## Installation
 
-Not yet on pub.dev. Use a git or path dependency:
+```sh
+flutter pub add flow_keep
+```
+
+Or add it to `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  flow_keep:
-    git: https://github.com/iamrama/flowkeep
+  flow_keep: ^0.1.0
 ```
 
 ## Quick start
@@ -243,12 +266,13 @@ Implement `FlowKeepStorage` to use another database.
 
 ## Example application
 
-`example/` contains a dark KYC journey and a checkout journey, recovery prompt,
+The [example app](https://github.com/iamrama/flowkeep/tree/main/example) contains a dark KYC journey and a checkout journey, recovery prompt,
 drafts, history and settings, all built on the public API. "Use sample"
 buttons let you try KYC without a camera or a real document.
 
 ```sh
-cd example
+git clone https://github.com/iamrama/flowkeep.git
+cd flowkeep/example
 flutter run
 ```
 
